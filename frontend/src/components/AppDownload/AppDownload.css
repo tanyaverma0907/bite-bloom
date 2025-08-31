@@ -1,0 +1,104 @@
+/* AppDownload.css
+
+.app-download {
+  background-color: #fff5f0;
+  padding: 50px 20px;
+  text-align: center;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  margin: 40px auto;
+  max-width: 600px;
+
+  margin: auto auto;
+  margin-top: 100px;
+  font-size: max(3vw, 20px);
+  text-align: center;
+  font-weight: 500;
+}
+
+.app-download p {
+  font-size: 20px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 25px;
+  line-height: 1.5;
+}
+
+.app-download-platforms {
+  display: flex;
+  justify-content: center;
+  gap: max(2vw, 10px);
+  margin-top: 40px;
+
+}
+
+.app-download-platforms img {
+  width: max(30vw, 120px);
+  cursor: pointer;
+  max-width: 180px;
+  transition: transform 0.5s ease;
+}
+
+.app-download-platforms img:hover {
+  transform: scale(1.05);
+} */
+
+/* AppDownload.css */
+
+.app-download {
+  background: linear-gradient(135deg,rgb(142, 124, 122),rgb(110, 108, 108));
+  padding: 60px 30px;
+  text-align: center;
+  border-radius: 20px;
+  color: white;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+  margin: 60px auto;
+  max-width: 700px;
+  position: relative;
+  overflow: hidden;
+}
+
+.app-download::before {
+  content: '';
+  position: absolute;
+  width: 250px;
+  height: 250px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 50%;
+  top: -50px;
+  right: -50px;
+  z-index: 0;
+}
+
+.app-download p {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 30px;
+  line-height: 1.5;
+  z-index: 1;
+  position: relative;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.2);
+}
+
+.app-download-platforms {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+  z-index: 1;
+  position: relative;
+}
+
+.app-download-platforms img {
+  width: 160px;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(255, 255, 255, 0.2);
+}
+
+.app-download-platforms img:hover {
+  transform: scale(1.08);
+  box-shadow: 0 6px 20px rgba(255, 255, 255, 0.4);
+}
+

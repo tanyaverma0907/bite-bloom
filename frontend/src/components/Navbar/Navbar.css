@@ -1,0 +1,141 @@
+/* ===== Base Navbar Styling ===== */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background:rgb(250, 244, 244);
+  padding: 16px 24px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  position: relative;
+  z-index: 100;
+  margin-bottom: 15px;
+  margin-top: 15px;
+}
+
+.logo {
+  width: 120px;
+  height: auto;
+}
+
+/* ===== Desktop Menu ===== */
+.navbar-menu {
+  display: flex;
+  list-style: none;
+  gap: 30px;
+  font-size: 18px;
+  font-weight: 500;
+  color: #333;
+}
+
+.navbar-menu li {
+  cursor: pointer;
+  position: relative;
+  padding: 5px 0;
+}
+
+.navbar-menu .active::after,
+.navbar-menu li:hover::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 2px;
+  background-color: #ff4e4e;
+}
+
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+/* Button */
+.navbar button {
+  background: #ff4e4e;
+  color: white;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 30px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.navbar button:hover {
+  background: #e03d3d;
+}
+
+/* Search Icon */
+.navbar-search-icon {
+  position: relative;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.navbar-search-icon .dot {
+  position: absolute;
+  top: -4px;
+  right: -4px;
+  width: 8px;
+  height: 8px;
+  background-color: red;
+  border-radius: 50%;
+}
+
+/* ===== Mobile Styles ===== */
+.navbar-toggle {
+  display: none;
+  font-size: 26px;
+  cursor: pointer;
+  color: #333;
+  background: none;
+  border: none;
+}
+
+/* Slide-in Menu */
+@media (max-width: 768px) {
+  .navbar {
+    padding: 16px 20px;
+  }
+
+  .navbar-toggle {
+    display: block;
+  }
+
+  .navbar-menu {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    height: 100vh;
+    width: 70%;
+    background-color: #fff;
+    flex-direction: column;
+    padding: 80px 20px;
+    gap: 25px;
+    box-shadow: -5px 0 15px rgba(0, 0, 0, 0.1);
+    transition: right 0.3s ease;
+    z-index: 200;
+  }
+
+  .navbar-menu.open {
+    right: 0;
+  }
+
+  .navbar-right {
+    display: none;
+  }
+
+  .mobile-backdrop {
+    display: none;
+  }
+
+  .mobile-backdrop.show {
+    display: block;
+    position: fixed;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.4);
+    z-index: 150;
+  }
+}
+
